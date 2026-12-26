@@ -413,11 +413,14 @@ function Dashboard() {
   }, [activePage]);
 
   useEffect(() => {
+    if (activePage !== "overview") return;
+
     const timer = window.setInterval(() => {
       setHeroSlide(current => (current + 1) % 4);
     }, 5000);
+
     return () => window.clearInterval(timer);
-  }, []);
+  }, [activePage]);
 
   useEffect(() => {
     try {
