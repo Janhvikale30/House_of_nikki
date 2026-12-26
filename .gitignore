@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Runtime files
+*.log
+.DS_Store
+
+# Private employee documents
+backend/private_uploads/employee-documents/*
+!backend/private_uploads/employee-documents/.gitkeep
+
+# Local database exports
+house_of_nikki_ems_backup.sql
