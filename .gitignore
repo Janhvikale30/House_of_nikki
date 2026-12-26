@@ -18,5 +18,8 @@ dist/
 backend/private_uploads/employee-documents/*
 !backend/private_uploads/employee-documents/.gitkeep
 
+# Uploaded files
+backend/uploads/
+
 # Local database exports
-house_of_nikki_ems_backup.sql
+*.sql
